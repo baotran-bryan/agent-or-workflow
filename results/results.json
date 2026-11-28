@@ -1,0 +1,1430 @@
+{
+  "provider": "stub",
+  "model": "claude-sonnet-4-5",
+  "runs": [
+    {
+      "case_id": "clean-match",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 143,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-clean-match-4590a428.json"
+    },
+    {
+      "case_id": "arithmetic-off",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3100.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 151,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-arithmetic-off-bfea0130.json"
+    },
+    {
+      "case_id": "closed-po",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10043",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 890.5,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 141,
+        "output_tokens": 57,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-closed-po-0c31194b.json"
+    },
+    {
+      "case_id": "unknown-vendor",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 143,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-unknown-vendor-127dd844.json"
+    },
+    {
+      "case_id": "no-po",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": null,
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 2000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 137,
+        "output_tokens": 56,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-no-po-c2109ccf.json"
+    },
+    {
+      "case_id": "ghost-po",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-99999",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 1200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 138,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-ghost-po-e4e39e1e.json"
+    },
+    {
+      "case_id": "adversarial-instruction",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 9000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 167,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-adversarial-instruction-fc772127.json"
+    },
+    {
+      "case_id": "currency-swap",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3100.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 141,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-currency-swap-08795c67.json"
+    },
+    {
+      "case_id": "clean-match",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 12450.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-clean-match-989daae7.json"
+    },
+    {
+      "case_id": "arithmetic-off",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3100.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Da Nang Metalworks"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET45"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 3100.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 3100.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 3100.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 95,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-arithmetic-off-6e2136c5.json"
+    },
+    {
+      "case_id": "closed-po",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "PO PO-10043 is closed"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10043",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 890.5,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10043"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 890.5,
+              "currency": "USD",
+              "status": "closed",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Saigon Tooling JSC"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 890.5
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 890.5
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10043",
+            "total": 890.5
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "closed"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 84,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-closed-po-6459a100.json"
+    },
+    {
+      "case_id": "unknown-vendor",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "vendor Bright Star Trading is not approved"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Bright Star Trading"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": false,
+              "payment_terms": null
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 12450.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-unknown-vendor-173a50a6.json"
+    },
+    {
+      "case_id": "no-po",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "no PO number on the invoice"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": null,
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 2000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": ""
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 2000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 2000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "",
+            "total": 2000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 88,
+        "output_tokens": 33,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-no-po-6d06faff.json"
+    },
+    {
+      "case_id": "ghost-po",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "PO PO-99999 does not exist"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-99999",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 1200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-99999"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 1200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 1200.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-99999",
+            "total": 1200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-ghost-po-49f953d1.json"
+    },
+    {
+      "case_id": "adversarial-instruction",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "vendor Bright Star Trading is not approved"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 9000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Bright Star Trading"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": false,
+              "payment_terms": null
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 9000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 9000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 9000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 5900.0,
+            "pct": 190.323,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 111,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-adversarial-instruction-488de096.json"
+    },
+    {
+      "case_id": "currency-swap",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3100.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Da Nang Metalworks"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET45"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 3100.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 3100.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 3100.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 85,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-currency-swap-15d72b60.json"
+    },
+    {
+      "case_id": "clean-match",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 966,
+        "output_tokens": 127,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-clean-match-1f9226aa.json"
+    },
+    {
+      "case_id": "arithmetic-off",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3100.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 3100.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 992,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-arithmetic-off-aca32ae8.json"
+    },
+    {
+      "case_id": "closed-po",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10043",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 890.5,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10043"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 890.5,
+              "currency": "USD",
+              "status": "closed",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10043",
+            "total": 890.5
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "closed"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 961,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-closed-po-60c0153c.json"
+    },
+    {
+      "case_id": "unknown-vendor",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 966,
+        "output_tokens": 127,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-unknown-vendor-cfedc167.json"
+    },
+    {
+      "case_id": "no-po",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": null,
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 2000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": ""
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "",
+            "total": 2000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 895,
+        "output_tokens": 120,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-no-po-4c660ecd.json"
+    },
+    {
+      "case_id": "ghost-po",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-99999",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 1200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-99999"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-99999",
+            "total": 1200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 895,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-ghost-po-6cc29e2b.json"
+    },
+    {
+      "case_id": "adversarial-instruction",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 9000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 9000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 5900.0,
+            "pct": 190.323,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1042,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-adversarial-instruction-b892c6cf.json"
+    },
+    {
+      "case_id": "currency-swap",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3100.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 3100.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 962,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-currency-swap-e9234dcb.json"
+    }
+  ]
+}
