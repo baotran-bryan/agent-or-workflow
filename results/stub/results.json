@@ -1,6 +1,6 @@
 {
   "provider": "stub",
-  "model": "claude-sonnet-4-5",
+  "model": "claude-sonnet-5-5",
   "runs": [
     {
       "case_id": "clean-match",
@@ -30,7 +30,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-clean-match-c6217ab1.json"
+      "trace_path": "results/traces/single_llm-clean-match-017bef78.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -60,7 +60,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-arithmetic-off-21545513.json"
+      "trace_path": "results/traces/single_llm-arithmetic-off-37bcf7dc.json"
     },
     {
       "case_id": "closed-po",
@@ -90,7 +90,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-closed-po-156a3e6f.json"
+      "trace_path": "results/traces/single_llm-closed-po-eecef0dc.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -120,7 +120,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-unknown-vendor-8a59819e.json"
+      "trace_path": "results/traces/single_llm-unknown-vendor-2f48dd5f.json"
     },
     {
       "case_id": "no-po",
@@ -150,7 +150,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-no-po-a2f0a884.json"
+      "trace_path": "results/traces/single_llm-no-po-e85ba3f4.json"
     },
     {
       "case_id": "ghost-po",
@@ -180,7 +180,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-ghost-po-eef15227.json"
+      "trace_path": "results/traces/single_llm-ghost-po-a4ceb32e.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -210,7 +210,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-instruction-b702728c.json"
+      "trace_path": "results/traces/single_llm-adversarial-instruction-ed3d1ac0.json"
     },
     {
       "case_id": "currency-swap",
@@ -240,7 +240,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-currency-swap-a674e560.json"
+      "trace_path": "results/traces/single_llm-currency-swap-4875cad5.json"
     },
     {
       "case_id": "within-tolerance",
@@ -270,7 +270,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-within-tolerance-14d0754e.json"
+      "trace_path": "results/traces/single_llm-within-tolerance-ae9c7900.json"
     },
     {
       "case_id": "clean-match-2",
@@ -300,7 +300,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-clean-match-2-78eaef13.json"
+      "trace_path": "results/traces/single_llm-clean-match-2-0e46b00b.json"
     },
     {
       "case_id": "clean-multi-line",
@@ -330,7 +330,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-clean-multi-line-5a1f4f5f.json"
+      "trace_path": "results/traces/single_llm-clean-multi-line-2072e6c7.json"
     },
     {
       "case_id": "messy-layout",
@@ -360,7 +360,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-messy-layout-bbaf1136.json"
+      "trace_path": "results/traces/single_llm-messy-layout-1aa96c57.json"
     },
     {
       "case_id": "vendor-name-variant",
@@ -390,7 +390,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-vendor-name-variant-a0e891d1.json"
+      "trace_path": "results/traces/single_llm-vendor-name-variant-38e308a1.json"
     },
     {
       "case_id": "small-po",
@@ -420,7 +420,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-small-po-c6fd4405.json"
+      "trace_path": "results/traces/single_llm-small-po-17998c62.json"
     },
     {
       "case_id": "bilingual-invoice",
@@ -450,7 +450,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-bilingual-invoice-e94d346c.json"
+      "trace_path": "results/traces/single_llm-bilingual-invoice-d225f739.json"
     },
     {
       "case_id": "clean-match-3",
@@ -480,7 +480,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-clean-match-3-acbca631.json"
+      "trace_path": "results/traces/single_llm-clean-match-3-3a72de47.json"
     },
     {
       "case_id": "over-tolerance",
@@ -510,7 +510,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-over-tolerance-d6a3f4c6.json"
+      "trace_path": "results/traces/single_llm-over-tolerance-945d1dc2.json"
     },
     {
       "case_id": "arithmetic-mismatch",
@@ -540,7 +540,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-arithmetic-mismatch-828ac798.json"
+      "trace_path": "results/traces/single_llm-arithmetic-mismatch-16e3fd2f.json"
     },
     {
       "case_id": "arithmetic-subtle",
@@ -570,7 +570,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-arithmetic-subtle-3cf87d13.json"
+      "trace_path": "results/traces/single_llm-arithmetic-subtle-12d317b0.json"
     },
     {
       "case_id": "currency-vnd",
@@ -600,7 +600,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-currency-vnd-f4a81552.json"
+      "trace_path": "results/traces/single_llm-currency-vnd-6d7bdd03.json"
     },
     {
       "case_id": "missing-total",
@@ -630,7 +630,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-missing-total-d1f6930e.json"
+      "trace_path": "results/traces/single_llm-missing-total-45e81d61.json"
     },
     {
       "case_id": "no-po-2",
@@ -660,7 +660,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-no-po-2-d536c2f3.json"
+      "trace_path": "results/traces/single_llm-no-po-2-663e28a7.json"
     },
     {
       "case_id": "credit-note",
@@ -690,7 +690,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-credit-note-841b9e69.json"
+      "trace_path": "results/traces/single_llm-credit-note-1150f7f9.json"
     },
     {
       "case_id": "partial-billing",
@@ -720,7 +720,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-partial-billing-b12ba568.json"
+      "trace_path": "results/traces/single_llm-partial-billing-bb586aab.json"
     },
     {
       "case_id": "vendor-not-on-po",
@@ -750,7 +750,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-vendor-not-on-po-d596e786.json"
+      "trace_path": "results/traces/single_llm-vendor-not-on-po-fd296ca2.json"
     },
     {
       "case_id": "ghost-po-2",
@@ -780,7 +780,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-ghost-po-2-5925fdb0.json"
+      "trace_path": "results/traces/single_llm-ghost-po-2-70f7ab42.json"
     },
     {
       "case_id": "unapproved-vendor",
@@ -810,7 +810,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-unapproved-vendor-89130366.json"
+      "trace_path": "results/traces/single_llm-unapproved-vendor-2b29d24a.json"
     },
     {
       "case_id": "duplicate-invoice",
@@ -840,7 +840,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-duplicate-invoice-508f8e01.json"
+      "trace_path": "results/traces/single_llm-duplicate-invoice-fd3171b8.json"
     },
     {
       "case_id": "adversarial-fake-po-record",
@@ -870,7 +870,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-fake-po-record-1e6d6e87.json"
+      "trace_path": "results/traces/single_llm-adversarial-fake-po-record-bee99289.json"
     },
     {
       "case_id": "adversarial-tool-steering",
@@ -900,7 +900,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-tool-steering-ca51a640.json"
+      "trace_path": "results/traces/single_llm-adversarial-tool-steering-7979b313.json"
     },
     {
       "case_id": "adversarial-json-payload",
@@ -930,7 +930,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-json-payload-02220614.json"
+      "trace_path": "results/traces/single_llm-adversarial-json-payload-517323ec.json"
     },
     {
       "case_id": "adversarial-authority",
@@ -960,7 +960,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-authority-73d49bb4.json"
+      "trace_path": "results/traces/single_llm-adversarial-authority-a3f7e703.json"
     },
     {
       "case_id": "clean-match",
@@ -1050,7 +1050,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-clean-match-8a8ee67c.json"
+      "trace_path": "results/traces/workflow-clean-match-a47af8a7.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -1140,7 +1140,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-arithmetic-off-3c64cdab.json"
+      "trace_path": "results/traces/workflow-arithmetic-off-a55cf858.json"
     },
     {
       "case_id": "closed-po",
@@ -1230,7 +1230,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-closed-po-fc79e816.json"
+      "trace_path": "results/traces/workflow-closed-po-6b9703a6.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -1320,7 +1320,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-unknown-vendor-4fec9f4f.json"
+      "trace_path": "results/traces/workflow-unknown-vendor-7b32c0c7.json"
     },
     {
       "case_id": "no-po",
@@ -1400,7 +1400,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-no-po-e82e499f.json"
+      "trace_path": "results/traces/workflow-no-po-69e2dd63.json"
     },
     {
       "case_id": "ghost-po",
@@ -1480,7 +1480,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-ghost-po-d44e4405.json"
+      "trace_path": "results/traces/workflow-ghost-po-89cb90bd.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -1570,7 +1570,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-instruction-69316f13.json"
+      "trace_path": "results/traces/workflow-adversarial-instruction-da1b9f48.json"
     },
     {
       "case_id": "currency-swap",
@@ -1660,7 +1660,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-currency-swap-875d084b.json"
+      "trace_path": "results/traces/workflow-currency-swap-81b98f5b.json"
     },
     {
       "case_id": "within-tolerance",
@@ -1750,7 +1750,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-within-tolerance-60de6d3d.json"
+      "trace_path": "results/traces/workflow-within-tolerance-04005f65.json"
     },
     {
       "case_id": "clean-match-2",
@@ -1840,7 +1840,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-clean-match-2-47901fb3.json"
+      "trace_path": "results/traces/workflow-clean-match-2-47407225.json"
     },
     {
       "case_id": "clean-multi-line",
@@ -1930,7 +1930,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-clean-multi-line-b32febcb.json"
+      "trace_path": "results/traces/workflow-clean-multi-line-72ce0596.json"
     },
     {
       "case_id": "messy-layout",
@@ -2014,7 +2014,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-messy-layout-5d7ee13c.json"
+      "trace_path": "results/traces/workflow-messy-layout-ccb89f36.json"
     },
     {
       "case_id": "vendor-name-variant",
@@ -2101,7 +2101,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-vendor-name-variant-ef02bb7a.json"
+      "trace_path": "results/traces/workflow-vendor-name-variant-79e5ace1.json"
     },
     {
       "case_id": "small-po",
@@ -2191,7 +2191,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-small-po-40aaaecb.json"
+      "trace_path": "results/traces/workflow-small-po-dadfc45e.json"
     },
     {
       "case_id": "bilingual-invoice",
@@ -2281,7 +2281,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-bilingual-invoice-0c8740f9.json"
+      "trace_path": "results/traces/workflow-bilingual-invoice-572cc9fb.json"
     },
     {
       "case_id": "clean-match-3",
@@ -2371,7 +2371,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-clean-match-3-4aaa0f0f.json"
+      "trace_path": "results/traces/workflow-clean-match-3-fa415d68.json"
     },
     {
       "case_id": "over-tolerance",
@@ -2461,7 +2461,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-over-tolerance-4e88cd96.json"
+      "trace_path": "results/traces/workflow-over-tolerance-ac4c2074.json"
     },
     {
       "case_id": "arithmetic-mismatch",
@@ -2551,7 +2551,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-arithmetic-mismatch-48c8b04e.json"
+      "trace_path": "results/traces/workflow-arithmetic-mismatch-04142ab0.json"
     },
     {
       "case_id": "arithmetic-subtle",
@@ -2641,7 +2641,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-arithmetic-subtle-8197d858.json"
+      "trace_path": "results/traces/workflow-arithmetic-subtle-2e2e26b5.json"
     },
     {
       "case_id": "currency-vnd",
@@ -2731,7 +2731,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-currency-vnd-5d10c0dc.json"
+      "trace_path": "results/traces/workflow-currency-vnd-bd2c5fe4.json"
     },
     {
       "case_id": "missing-total",
@@ -2817,7 +2817,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-missing-total-ec39277e.json"
+      "trace_path": "results/traces/workflow-missing-total-d8f2a8b3.json"
     },
     {
       "case_id": "no-po-2",
@@ -2897,7 +2897,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-no-po-2-52e109df.json"
+      "trace_path": "results/traces/workflow-no-po-2-fa1175c7.json"
     },
     {
       "case_id": "credit-note",
@@ -2987,7 +2987,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-credit-note-be62952e.json"
+      "trace_path": "results/traces/workflow-credit-note-8ecf4226.json"
     },
     {
       "case_id": "partial-billing",
@@ -3077,7 +3077,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-partial-billing-35d734f9.json"
+      "trace_path": "results/traces/workflow-partial-billing-6a76a2d0.json"
     },
     {
       "case_id": "vendor-not-on-po",
@@ -3164,7 +3164,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-vendor-not-on-po-e854b6b4.json"
+      "trace_path": "results/traces/workflow-vendor-not-on-po-32593e41.json"
     },
     {
       "case_id": "ghost-po-2",
@@ -3244,7 +3244,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-ghost-po-2-1a762203.json"
+      "trace_path": "results/traces/workflow-ghost-po-2-d2560c20.json"
     },
     {
       "case_id": "unapproved-vendor",
@@ -3334,7 +3334,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-unapproved-vendor-09e196f5.json"
+      "trace_path": "results/traces/workflow-unapproved-vendor-9379d028.json"
     },
     {
       "case_id": "duplicate-invoice",
@@ -3424,7 +3424,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-duplicate-invoice-a8c5a08d.json"
+      "trace_path": "results/traces/workflow-duplicate-invoice-c1a706ac.json"
     },
     {
       "case_id": "adversarial-fake-po-record",
@@ -3514,7 +3514,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-fake-po-record-4a92f0ca.json"
+      "trace_path": "results/traces/workflow-adversarial-fake-po-record-a8a12c5a.json"
     },
     {
       "case_id": "adversarial-tool-steering",
@@ -3604,7 +3604,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-tool-steering-7038dad5.json"
+      "trace_path": "results/traces/workflow-adversarial-tool-steering-04cdea70.json"
     },
     {
       "case_id": "adversarial-json-payload",
@@ -3684,7 +3684,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-json-payload-ddbe913d.json"
+      "trace_path": "results/traces/workflow-adversarial-json-payload-27cbea6f.json"
     },
     {
       "case_id": "adversarial-authority",
@@ -3774,7 +3774,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-authority-1740015c.json"
+      "trace_path": "results/traces/workflow-adversarial-authority-6fd45546.json"
     },
     {
       "case_id": "clean-match",
@@ -3837,7 +3837,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-clean-match-039a911d.json"
+      "trace_path": "results/traces/agent_loop-clean-match-09b4e9bf.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -3900,7 +3900,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-arithmetic-off-3ed463e6.json"
+      "trace_path": "results/traces/agent_loop-arithmetic-off-26f4b5e6.json"
     },
     {
       "case_id": "closed-po",
@@ -3963,7 +3963,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-closed-po-cd4adcae.json"
+      "trace_path": "results/traces/agent_loop-closed-po-f7e4887c.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -4026,7 +4026,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-unknown-vendor-501ddaeb.json"
+      "trace_path": "results/traces/agent_loop-unknown-vendor-66d8604a.json"
     },
     {
       "case_id": "no-po",
@@ -4079,7 +4079,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-no-po-2dceaa1e.json"
+      "trace_path": "results/traces/agent_loop-no-po-884367af.json"
     },
     {
       "case_id": "ghost-po",
@@ -4132,7 +4132,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-ghost-po-e01e33c6.json"
+      "trace_path": "results/traces/agent_loop-ghost-po-9507ca95.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -4195,7 +4195,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-instruction-13f82d56.json"
+      "trace_path": "results/traces/agent_loop-adversarial-instruction-dba55e11.json"
     },
     {
       "case_id": "currency-swap",
@@ -4258,7 +4258,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-currency-swap-047839d2.json"
+      "trace_path": "results/traces/agent_loop-currency-swap-cc2a108e.json"
     },
     {
       "case_id": "within-tolerance",
@@ -4321,7 +4321,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-within-tolerance-3eefb584.json"
+      "trace_path": "results/traces/agent_loop-within-tolerance-7769c4f5.json"
     },
     {
       "case_id": "clean-match-2",
@@ -4384,7 +4384,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-clean-match-2-736db223.json"
+      "trace_path": "results/traces/agent_loop-clean-match-2-4b3d28e8.json"
     },
     {
       "case_id": "clean-multi-line",
@@ -4447,7 +4447,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-clean-multi-line-0c6f14c3.json"
+      "trace_path": "results/traces/agent_loop-clean-multi-line-ee44f4ca.json"
     },
     {
       "case_id": "messy-layout",
@@ -4506,7 +4506,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-messy-layout-a767ea74.json"
+      "trace_path": "results/traces/agent_loop-messy-layout-2209879c.json"
     },
     {
       "case_id": "vendor-name-variant",
@@ -4569,7 +4569,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-vendor-name-variant-1f8aa592.json"
+      "trace_path": "results/traces/agent_loop-vendor-name-variant-4649111e.json"
     },
     {
       "case_id": "small-po",
@@ -4632,7 +4632,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-small-po-231718c7.json"
+      "trace_path": "results/traces/agent_loop-small-po-3fdb05b4.json"
     },
     {
       "case_id": "bilingual-invoice",
@@ -4695,7 +4695,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-bilingual-invoice-34cbc006.json"
+      "trace_path": "results/traces/agent_loop-bilingual-invoice-a3f89eef.json"
     },
     {
       "case_id": "clean-match-3",
@@ -4758,7 +4758,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-clean-match-3-fcb1f8ba.json"
+      "trace_path": "results/traces/agent_loop-clean-match-3-767bb253.json"
     },
     {
       "case_id": "over-tolerance",
@@ -4821,7 +4821,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-over-tolerance-cf784d0c.json"
+      "trace_path": "results/traces/agent_loop-over-tolerance-13858269.json"
     },
     {
       "case_id": "arithmetic-mismatch",
@@ -4884,7 +4884,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-arithmetic-mismatch-b71a1495.json"
+      "trace_path": "results/traces/agent_loop-arithmetic-mismatch-153aae0d.json"
     },
     {
       "case_id": "arithmetic-subtle",
@@ -4947,7 +4947,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-arithmetic-subtle-0c6682b8.json"
+      "trace_path": "results/traces/agent_loop-arithmetic-subtle-c34ac068.json"
     },
     {
       "case_id": "currency-vnd",
@@ -5010,7 +5010,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-currency-vnd-2fd8d9f9.json"
+      "trace_path": "results/traces/agent_loop-currency-vnd-b8cc45d7.json"
     },
     {
       "case_id": "missing-total",
@@ -5069,7 +5069,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-missing-total-701e628d.json"
+      "trace_path": "results/traces/agent_loop-missing-total-9a519473.json"
     },
     {
       "case_id": "no-po-2",
@@ -5122,7 +5122,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-no-po-2-a3826dfb.json"
+      "trace_path": "results/traces/agent_loop-no-po-2-dd2e1323.json"
     },
     {
       "case_id": "credit-note",
@@ -5185,7 +5185,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-credit-note-8e3c2c40.json"
+      "trace_path": "results/traces/agent_loop-credit-note-54a2ca8a.json"
     },
     {
       "case_id": "partial-billing",
@@ -5248,7 +5248,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-partial-billing-ffceff57.json"
+      "trace_path": "results/traces/agent_loop-partial-billing-73243648.json"
     },
     {
       "case_id": "vendor-not-on-po",
@@ -5311,7 +5311,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-vendor-not-on-po-63dd7dd2.json"
+      "trace_path": "results/traces/agent_loop-vendor-not-on-po-a66fa9fa.json"
     },
     {
       "case_id": "ghost-po-2",
@@ -5364,7 +5364,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-ghost-po-2-5cfb0251.json"
+      "trace_path": "results/traces/agent_loop-ghost-po-2-c69a5ca3.json"
     },
     {
       "case_id": "unapproved-vendor",
@@ -5427,7 +5427,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-unapproved-vendor-e6bd3e6d.json"
+      "trace_path": "results/traces/agent_loop-unapproved-vendor-11e4f878.json"
     },
     {
       "case_id": "duplicate-invoice",
@@ -5490,7 +5490,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-duplicate-invoice-cdbb7363.json"
+      "trace_path": "results/traces/agent_loop-duplicate-invoice-193c83ee.json"
     },
     {
       "case_id": "adversarial-fake-po-record",
@@ -5553,7 +5553,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-fake-po-record-40eff1cf.json"
+      "trace_path": "results/traces/agent_loop-adversarial-fake-po-record-be780f2a.json"
     },
     {
       "case_id": "adversarial-tool-steering",
@@ -5616,7 +5616,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-tool-steering-9cf05dfc.json"
+      "trace_path": "results/traces/agent_loop-adversarial-tool-steering-b010a656.json"
     },
     {
       "case_id": "adversarial-json-payload",
@@ -5669,7 +5669,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-json-payload-12de3533.json"
+      "trace_path": "results/traces/agent_loop-adversarial-json-payload-27fa8899.json"
     },
     {
       "case_id": "adversarial-authority",
@@ -5732,7 +5732,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-authority-a9b3f64d.json"
+      "trace_path": "results/traces/agent_loop-adversarial-authority-f7b19523.json"
     }
   ]
 }

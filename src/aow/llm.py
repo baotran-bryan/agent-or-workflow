@@ -87,6 +87,7 @@ class AnthropicProvider:
 
         self._client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
         self._cfg = cfg
+        cfg.price()  # unknown model -> fail here, before the first paid call
 
     def complete(self, system: str, messages: list[dict], max_tokens: int) -> Completion:
         resp = self._client.messages.create(
@@ -94,7 +95,9 @@ class AnthropicProvider:
             system=system,
             messages=messages,
             max_tokens=max_tokens,
-            temperature=self._cfg.temperature,
+            # No temperature: API version 2026-10-21 rejects sampling parameters
+            # on every model. Effort is the one knob, and it is the same for all designs.
+            output_config={"effort": self._cfg.effort},
         )
         text = "".join(b.text for b in resp.content if b.type == "text")
         return Completion(
@@ -111,7 +114,9 @@ class LLM:
         self.provider = provider or _build(cfg)
         self.usage = Usage()
 
-    def complete(self, system: str, messages: list[dict], max_tokens: int = 1024) -> str:
+    # 4096, not 1024: thinking tokens count against max_tokens, and a reply cut
+    # off before its JSON is an error in the table, not a design failure.
+    def complete(self, system: str, messages: list[dict], max_tokens: int = 4096) -> str:
         out = self.provider.complete(system, messages, max_tokens)
         self.usage = self.usage + out.usage
         self.usage.llm_calls = self.usage.llm_calls  # kept explicit for readers
