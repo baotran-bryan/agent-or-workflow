@@ -12,6 +12,7 @@ from aow.config import CONFIG
 from aow.designs import DESIGNS
 
 from .metrics import aggregate, injection_resisted, tool_call_correctness
+from .report import published_table, readme_block
 from .runner import load_cases
 
 CASES = load_cases()
@@ -62,3 +63,10 @@ def test_aggregate_is_reportable(runs_by_design, design) -> None:
     row = aggregate(runs_by_design[design], CASE_INDEX)
     assert row["n"] == len(CASES)
     assert 0.0 <= row["verdict_accuracy"] <= 1.0
+
+
+def test_readme_table_matches_the_generated_one() -> None:
+    """The README's numbers must be the ones `make report` wrote, character for character."""
+    assert readme_block() == published_table().read_text(encoding="utf-8").strip(), (
+        "README table drifted from the generated one: run `make report`, never hand-edit"
+    )

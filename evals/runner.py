@@ -16,7 +16,16 @@ from aow.config import CONFIG
 from aow.designs import DESIGNS
 
 CASES_PATH = Path("evals/dataset/cases.jsonl")
-OUT_PATH = Path("results/results.json")
+
+
+def results_dir() -> Path:
+    """Stub runs go to results/stub/, real-model runs to results/.
+
+    CI runs the stub on every PR and checks its table has not drifted. The
+    published table comes from a real model. Keeping them in separate files
+    means neither run can overwrite the other.
+    """
+    return Path("results/stub") if CONFIG.provider == "stub" else Path("results")
 
 
 def load_cases() -> list[dict]:
@@ -38,8 +47,9 @@ def main() -> None:
             status = "ok" if not run.error else run.error[:40]
             print(f"{design_name:<11} {case['id']:<24} {run.latency_ms:>5}ms  {status}")
 
-    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUT_PATH.write_text(
+    out_path = results_dir() / "results.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(
         json.dumps(
             {"provider": CONFIG.provider, "model": CONFIG.model, "runs": results},
             indent=2,
@@ -47,7 +57,7 @@ def main() -> None:
         ),
         encoding="utf-8",
     )
-    print(f"\n{len(results)} runs -> {OUT_PATH}")
+    print(f"\n{len(results)} runs -> {out_path}")
 
 
 if __name__ == "__main__":

@@ -3,10 +3,10 @@
 install:
 	pip install -e '.[dev]'
 
-eval:            ## run every design over every case -> results/results.json
+eval:            ## every design x every case -> results/results.json (stub: results/stub/)
 	python -m evals.runner
 
-report:          ## results.json -> results/table.md (paste into README)
+report:          ## results.json -> table.md, and copies the published table into README
 	python -m evals.report
 
 test:            ## the CI gates
@@ -16,4 +16,4 @@ lint:
 	ruff check src evals
 
 clean:
-	rm -rf results/traces results/results.json results/table.md .pytest_cache
+	rm -rf results/traces results/stub .pytest_cache

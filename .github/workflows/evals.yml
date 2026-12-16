@@ -23,8 +23,8 @@ jobs:
           make eval
           make report
           make test
-      - name: Fail if the table drifted from the committed one
-        run: git diff --exit-code -- results/table.md || (echo "run 'make eval report' and commit results/table.md" && exit 1)
+      - name: Fail if the stub table or the README drifted from the committed ones
+        run: git diff --exit-code -- results/stub/table.md README.md || (echo "run 'make eval report' on the stub and commit the result" && exit 1)
       - uses: actions/upload-artifact@v4
         if: always()
         with:
