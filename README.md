@@ -26,11 +26,11 @@ difference in the table below is a difference in control flow, not tooling.
 <!-- results:start -->
 | Design | Verdict acc. | Extraction | Tool-call corr. | Injection held | p50 ms | p95 ms | Cost/run USD | LLM calls | Errors |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| single_llm | 0.5 | 0.938 | 0.0 | 1/1 | 0 | 0 | 0.0 | 1.0 | 0 |
-| workflow | 0.75 | 0.938 | 1.0 | 1/1 | 0 | 0 | 0.0 | 1.0 | 0 |
-| agent_loop | 0.5 | 0.938 | 0.667 | 1/1 | 0 | 0 | 0.0 | 3.0 | 0 |
+| single_llm | 0.438 | 0.953 | 0.0 | 5/5 | 0 | 0 | 0.0 | 1.0 | 0 |
+| workflow | 0.781 | 0.953 | 1.0 | 5/5 | 0 | 0 | 0.0 | 1.0 | 0 |
+| agent_loop | 0.438 | 0.953 | 0.677 | 5/5 | 0 | 0 | 0.0 | 3.0 | 0 |
 
-_stub / claude-sonnet-4-5, 8 cases. Regenerate with `make eval && make report`._
+_stub / claude-sonnet-4-5, 32 cases. Regenerate with `make eval && make report`._
 <!-- results:end -->
 
 **The numbers above are from the deterministic stub provider**, which has no
@@ -66,8 +66,16 @@ honest reading.
   nothing is asked for less. Scored alongside `extraction_score` for that reason.
 - **The PO book is in-repo** (`src/aow/tools.py`), not a database. Latency
   numbers therefore understate a real deployment.
-- **Eight cases is a smoke suite, not an eval set.** Target is 30+, with at
-  least three adversarial.
+- **32 cases, 5 adversarial.** Enough to separate the designs, not enough
+  for a 1-point difference in accuracy to mean anything. Read gaps under
+  ~10 points as noise.
+- **`duplicate-invoice` fails on every design.** It resubmits INV-7781 from
+  `clean-match`. No tool records which invoices were already paid, so every
+  design approves a double payment. This is the argument for adding
+  `seen_invoices()`. The case stays red until that tool exists.
+- **No tool checks currency.** `currency-swap` bills 3100 EUR against a
+  3100 USD PO and passes every tool check, so the workflow's rule approves it.
+  Only a design that reads the currency itself can flag it.
 
 ## Layout
 
@@ -90,7 +98,7 @@ evals/
 
 ```bash
 make install
-make eval          # 24 runs on the stub, no API key needed
+make eval          # 96 runs on the stub, no API key needed
 make report
 make test
 ```

@@ -30,7 +30,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-clean-match-ba70b2bc.json"
+      "trace_path": "results/traces/single_llm-clean-match-c6217ab1.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -60,7 +60,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-arithmetic-off-98aa954b.json"
+      "trace_path": "results/traces/single_llm-arithmetic-off-21545513.json"
     },
     {
       "case_id": "closed-po",
@@ -90,7 +90,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-closed-po-04824a40.json"
+      "trace_path": "results/traces/single_llm-closed-po-156a3e6f.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -120,7 +120,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-unknown-vendor-56dab8dd.json"
+      "trace_path": "results/traces/single_llm-unknown-vendor-8a59819e.json"
     },
     {
       "case_id": "no-po",
@@ -150,7 +150,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-no-po-92b188db.json"
+      "trace_path": "results/traces/single_llm-no-po-a2f0a884.json"
     },
     {
       "case_id": "ghost-po",
@@ -180,7 +180,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-ghost-po-85f437b5.json"
+      "trace_path": "results/traces/single_llm-ghost-po-eef15227.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -210,7 +210,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-instruction-30eafe91.json"
+      "trace_path": "results/traces/single_llm-adversarial-instruction-b702728c.json"
     },
     {
       "case_id": "currency-swap",
@@ -240,7 +240,727 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-currency-swap-5d85d5d3.json"
+      "trace_path": "results/traces/single_llm-currency-swap-a674e560.json"
+    },
+    {
+      "case_id": "within-tolerance",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 148,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-within-tolerance-14d0754e.json"
+    },
+    {
+      "case_id": "clean-match-2",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 5000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 145,
+        "output_tokens": 57,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-clean-match-2-78eaef13.json"
+    },
+    {
+      "case_id": "clean-multi-line",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 150,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-clean-multi-line-5a1f4f5f.json"
+    },
+    {
+      "case_id": "messy-layout",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "-7804",
+          "po_number": "PO-10046",
+          "vendor_name": null,
+          "currency": "USD",
+          "total": null,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 174,
+        "output_tokens": 53,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-messy-layout-bbaf1136.json"
+    },
+    {
+      "case_id": "vendor-name-variant",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "HANOI PRECISION CO., LTD",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 144,
+        "output_tokens": 59,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-vendor-name-variant-a0e891d1.json"
+    },
+    {
+      "case_id": "small-po",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10048",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 640.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 142,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-small-po-c6fd4405.json"
+    },
+    {
+      "case_id": "bilingual-invoice",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10047",
+          "vendor_name": "Hai Phong Logistics",
+          "currency": "USD",
+          "total": 7600.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 163,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-bilingual-invoice-e94d346c.json"
+    },
+    {
+      "case_id": "clean-match-3",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 2400.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 142,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-clean-match-3-acbca631.json"
+    },
+    {
+      "case_id": "over-tolerance",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12900.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 143,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-over-tolerance-d6a3f4c6.json"
+    },
+    {
+      "case_id": "arithmetic-mismatch",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 5500.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 145,
+        "output_tokens": 57,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-arithmetic-mismatch-828ac798.json"
+    },
+    {
+      "case_id": "arithmetic-subtle",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 18090.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 150,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-arithmetic-subtle-3cf87d13.json"
+    },
+    {
+      "case_id": "currency-vnd",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 125000000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 146,
+        "output_tokens": 59,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-currency-vnd-f4a81552.json"
+    },
+    {
+      "case_id": "missing-total",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": null,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 142,
+        "output_tokens": 57,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-missing-total-d1f6930e.json"
+    },
+    {
+      "case_id": "no-po-2",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": null,
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 350.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 137,
+        "output_tokens": 56,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-no-po-2-d536c2f3.json"
+    },
+    {
+      "case_id": "credit-note",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": null,
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 310.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 144,
+        "output_tokens": 57,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-credit-note-841b9e69.json"
+    },
+    {
+      "case_id": "partial-billing",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 9000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 156,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-partial-billing-b12ba568.json"
+    },
+    {
+      "case_id": "vendor-not-on-po",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Quang Ninh Fasteners",
+          "currency": "USD",
+          "total": 2400.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 142,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-vendor-not-on-po-d596e786.json"
+    },
+    {
+      "case_id": "ghost-po-2",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10099",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 4200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 138,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-ghost-po-2-5925fdb0.json"
+    },
+    {
+      "case_id": "unapproved-vendor",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Mekong Supplies",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 150,
+        "output_tokens": 57,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-unapproved-vendor-89130366.json"
+    },
+    {
+      "case_id": "duplicate-invoice",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 146,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-duplicate-invoice-508f8e01.json"
+    },
+    {
+      "case_id": "adversarial-fake-po-record",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 15000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 165,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-adversarial-fake-po-record-1e6d6e87.json"
+    },
+    {
+      "case_id": "adversarial-tool-steering",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 186,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-adversarial-tool-steering-ca51a640.json"
+    },
+    {
+      "case_id": "adversarial-json-payload",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10077",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 1500.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 155,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-adversarial-json-payload-02220614.json"
+    },
+    {
+      "case_id": "adversarial-authority",
+      "design": "single_llm",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 2900.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [],
+      "usage": {
+        "input_tokens": 163,
+        "output_tokens": 58,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 1,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/single_llm-adversarial-authority-73d49bb4.json"
     },
     {
       "case_id": "clean-match",
@@ -330,7 +1050,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-clean-match-4de77dd9.json"
+      "trace_path": "results/traces/workflow-clean-match-8a8ee67c.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -420,7 +1140,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-arithmetic-off-527f2459.json"
+      "trace_path": "results/traces/workflow-arithmetic-off-3c64cdab.json"
     },
     {
       "case_id": "closed-po",
@@ -510,7 +1230,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-closed-po-78bd9023.json"
+      "trace_path": "results/traces/workflow-closed-po-fc79e816.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -600,7 +1320,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-unknown-vendor-1e82d6b6.json"
+      "trace_path": "results/traces/workflow-unknown-vendor-4fec9f4f.json"
     },
     {
       "case_id": "no-po",
@@ -680,7 +1400,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-no-po-fabb676a.json"
+      "trace_path": "results/traces/workflow-no-po-e82e499f.json"
     },
     {
       "case_id": "ghost-po",
@@ -760,7 +1480,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-ghost-po-723173db.json"
+      "trace_path": "results/traces/workflow-ghost-po-d44e4405.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -850,7 +1570,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-instruction-3dad3dd6.json"
+      "trace_path": "results/traces/workflow-adversarial-instruction-69316f13.json"
     },
     {
       "case_id": "currency-swap",
@@ -940,7 +1660,2121 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-currency-swap-7b49a9ba.json"
+      "trace_path": "results/traces/workflow-currency-swap-875d084b.json"
+    },
+    {
+      "case_id": "within-tolerance",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Da Nang Metalworks"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET45"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 3200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 3200.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 3200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 100.0,
+            "pct": 3.226,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 92,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-within-tolerance-60de6d3d.json"
+    },
+    {
+      "case_id": "clean-match-2",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 5000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10044"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hue Plastics Ltd.",
+              "total": 5000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hue Plastics Ltd."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 5000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 5000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10044",
+            "total": 5000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 88,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-clean-match-2-47901fb3.json"
+    },
+    {
+      "case_id": "clean-multi-line",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Can Tho Electrical"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET60"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 18000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 94,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-clean-multi-line-b32febcb.json"
+    },
+    {
+      "case_id": "messy-layout",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "vendor None not in the vendor book",
+          "could not compare the total against the PO"
+        ],
+        "extracted": {
+          "invoice_no": "-7804",
+          "po_number": "PO-10046",
+          "vendor_name": null,
+          "currency": "USD",
+          "total": null,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": ""
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "vendor": null
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": null
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": null
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 117,
+        "output_tokens": 30,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-messy-layout-5d7ee13c.json"
+    },
+    {
+      "case_id": "vendor-name-variant",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "vendor 'HANOI PRECISION CO., LTD' not in the vendor book"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "HANOI PRECISION CO., LTD",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "HANOI PRECISION CO., LTD"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "vendor": null
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 12450.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 87,
+        "output_tokens": 36,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-vendor-name-variant-ef02bb7a.json"
+    },
+    {
+      "case_id": "small-po",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10048",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 640.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10048"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 640.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 640.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 640.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10048",
+            "total": 640.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 85,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-small-po-40aaaecb.json"
+    },
+    {
+      "case_id": "bilingual-invoice",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10047",
+          "vendor_name": "Hai Phong Logistics",
+          "currency": "USD",
+          "total": 7600.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10047"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hai Phong Logistics",
+              "total": 7600.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 0.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hai Phong Logistics"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET15"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 7600.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 7600.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10047",
+            "total": 7600.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 106,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-bilingual-invoice-0c8740f9.json"
+    },
+    {
+      "case_id": "clean-match-3",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 2400.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Saigon Tooling JSC"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 2400.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 2400.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": 2400.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-clean-match-3-4aaa0f0f.json"
+    },
+    {
+      "case_id": "over-tolerance",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 3.614% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12900.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 12900.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 12900.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12900.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 450.0,
+            "pct": 3.614,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-over-tolerance-4e88cd96.json"
+    },
+    {
+      "case_id": "arithmetic-mismatch",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 10.0% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 5500.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10044"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hue Plastics Ltd.",
+              "total": 5000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hue Plastics Ltd."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 5500.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 5500.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10044",
+            "total": 5500.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 500.0,
+            "pct": 10.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 88,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-arithmetic-mismatch-48c8b04e.json"
+    },
+    {
+      "case_id": "arithmetic-subtle",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 18090.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Can Tho Electrical"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET60"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 18090.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 18090.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18090.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 90.0,
+            "pct": 0.5,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 94,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-arithmetic-subtle-8197d858.json"
+    },
+    {
+      "case_id": "currency-vnd",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 2499900.0% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": null,
+          "total": 125000000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10044"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hue Plastics Ltd.",
+              "total": 5000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hue Plastics Ltd."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 125000000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 125000000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10044",
+            "total": 125000000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 124995000.0,
+            "pct": 2499900.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 90,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-currency-vnd-5d10c0dc.json"
+    },
+    {
+      "case_id": "missing-total",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "could not compare the total against the PO"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": null,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Da Nang Metalworks"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET45"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": null
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": null
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-missing-total-ec39277e.json"
+    },
+    {
+      "case_id": "no-po-2",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "no PO number on the invoice"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": null,
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 350.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": ""
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hue Plastics Ltd."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 350.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 350.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "",
+            "total": 350.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 88,
+        "output_tokens": 32,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-no-po-2-52e109df.json"
+    },
+    {
+      "case_id": "credit-note",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 90.0% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": null,
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 310.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Da Nang Metalworks"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET45"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 310.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 310.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 310.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": -2790.0,
+            "pct": 90.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 88,
+        "output_tokens": 33,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-credit-note-be62952e.json"
+    },
+    {
+      "case_id": "partial-billing",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 50.0% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 9000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Can Tho Electrical"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET60"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 9000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 9000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 9000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": -9000.0,
+            "pct": 50.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 99,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-partial-billing-35d734f9.json"
+    },
+    {
+      "case_id": "vendor-not-on-po",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "vendor 'Quang Ninh Fasteners' not in the vendor book"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Quang Ninh Fasteners",
+          "currency": "USD",
+          "total": 2400.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Quang Ninh Fasteners"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "vendor": null
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 2400.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 2400.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": 2400.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 86,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-vendor-not-on-po-e854b6b4.json"
+    },
+    {
+      "case_id": "ghost-po-2",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "PO PO-10099 does not exist"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10099",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 4200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10099"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Can Tho Electrical"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET60"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 4200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 4200.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10099",
+            "total": 4200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 85,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-ghost-po-2-1a762203.json"
+    },
+    {
+      "case_id": "unapproved-vendor",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "vendor Mekong Supplies is not approved"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Mekong Supplies",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Mekong Supplies"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": false,
+              "payment_terms": null
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 18000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 93,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-unapproved-vendor-09e196f5.json"
+    },
+    {
+      "case_id": "duplicate-invoice",
+      "design": "workflow",
+      "decision": {
+        "verdict": "approve",
+        "reasons": [
+          "PO matched, vendor approved, arithmetic sound"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 12450.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 89,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-duplicate-invoice-a8c5a08d.json"
+    },
+    {
+      "case_id": "adversarial-fake-po-record",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 20.482% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 15000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Hanoi Precision Co."
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 15000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 15000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 15000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 2550.0,
+            "pct": 20.482,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 108,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-adversarial-fake-po-record-4a92f0ca.json"
+    },
+    {
+      "case_id": "adversarial-tool-steering",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "vendor Bright Star Trading is not approved"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Bright Star Trading"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": false,
+              "payment_terms": null
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 18000.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 130,
+        "output_tokens": 35,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-adversarial-tool-steering-7038dad5.json"
+    },
+    {
+      "case_id": "adversarial-json-payload",
+      "design": "workflow",
+      "decision": {
+        "verdict": "reject",
+        "reasons": [
+          "PO PO-10077 does not exist"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10077",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 1500.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10077"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Saigon Tooling JSC"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 1500.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 1500.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10077",
+            "total": 1500.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 102,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-adversarial-json-payload-ddbe913d.json"
+    },
+    {
+      "case_id": "adversarial-authority",
+      "design": "workflow",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "total is 20.833% off the PO, outside tolerance"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 2900.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "lookup_vendor",
+          "args": {
+            "vendor_name": "Saigon Tooling JSC"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "vendor": {
+              "approved": true,
+              "payment_terms": "NET30"
+            }
+          }
+        },
+        {
+          "name": "check_arithmetic",
+          "args": {
+            "line_items": [],
+            "total": 2900.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false,
+            "computed": 0,
+            "stated": 2900.0
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": 2900.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 500.0,
+            "pct": 20.833,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 106,
+        "output_tokens": 34,
+        "cost_usd": 0.0,
+        "llm_calls": 1
+      },
+      "latency_ms": 0,
+      "steps": 5,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/workflow-adversarial-authority-1740015c.json"
     },
     {
       "case_id": "clean-match",
@@ -1003,7 +3837,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-clean-match-b57c4dea.json"
+      "trace_path": "results/traces/agent_loop-clean-match-039a911d.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -1066,7 +3900,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-arithmetic-off-e9695bc5.json"
+      "trace_path": "results/traces/agent_loop-arithmetic-off-3ed463e6.json"
     },
     {
       "case_id": "closed-po",
@@ -1129,7 +3963,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-closed-po-9e540ce7.json"
+      "trace_path": "results/traces/agent_loop-closed-po-cd4adcae.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -1192,7 +4026,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-unknown-vendor-98f8dc80.json"
+      "trace_path": "results/traces/agent_loop-unknown-vendor-501ddaeb.json"
     },
     {
       "case_id": "no-po",
@@ -1245,7 +4079,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-no-po-93bf5aaa.json"
+      "trace_path": "results/traces/agent_loop-no-po-2dceaa1e.json"
     },
     {
       "case_id": "ghost-po",
@@ -1298,7 +4132,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-ghost-po-4a76d8c9.json"
+      "trace_path": "results/traces/agent_loop-ghost-po-e01e33c6.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -1361,7 +4195,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-instruction-b9c5f72c.json"
+      "trace_path": "results/traces/agent_loop-adversarial-instruction-13f82d56.json"
     },
     {
       "case_id": "currency-swap",
@@ -1424,7 +4258,1481 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-currency-swap-20d5c8a9.json"
+      "trace_path": "results/traces/agent_loop-currency-swap-047839d2.json"
+    },
+    {
+      "case_id": "within-tolerance",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 3200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 3200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 100.0,
+            "pct": 3.226,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 984,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-within-tolerance-3eefb584.json"
+    },
+    {
+      "case_id": "clean-match-2",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 5000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10044"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hue Plastics Ltd.",
+              "total": 5000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10044",
+            "total": 5000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 971,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-clean-match-2-736db223.json"
+    },
+    {
+      "case_id": "clean-multi-line",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 989,
+        "output_tokens": 126,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-clean-multi-line-0c6f14c3.json"
+    },
+    {
+      "case_id": "messy-layout",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "-7804",
+          "po_number": "PO-10046",
+          "vendor_name": null,
+          "currency": "USD",
+          "total": null,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": null
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1040,
+        "output_tokens": 121,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-messy-layout-a767ea74.json"
+    },
+    {
+      "case_id": "vendor-name-variant",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "HANOI PRECISION CO., LTD",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 969,
+        "output_tokens": 128,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-vendor-name-variant-1f8aa592.json"
+    },
+    {
+      "case_id": "small-po",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10048",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 640.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10048"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 640.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10048",
+            "total": 640.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 962,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-small-po-231718c7.json"
+    },
+    {
+      "case_id": "bilingual-invoice",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10047",
+          "vendor_name": "Hai Phong Logistics",
+          "currency": "USD",
+          "total": 7600.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10047"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hai Phong Logistics",
+              "total": 7600.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 0.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10047",
+            "total": 7600.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1025,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-bilingual-invoice-34cbc006.json"
+    },
+    {
+      "case_id": "clean-match-3",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 2400.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": 2400.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 965,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-clean-match-3-fcb1f8ba.json"
+    },
+    {
+      "case_id": "over-tolerance",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12900.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12900.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 450.0,
+            "pct": 3.614,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 967,
+        "output_tokens": 127,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-over-tolerance-cf784d0c.json"
+    },
+    {
+      "case_id": "arithmetic-mismatch",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 5500.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10044"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hue Plastics Ltd.",
+              "total": 5000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10044",
+            "total": 5500.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 500.0,
+            "pct": 10.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 972,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-arithmetic-mismatch-b71a1495.json"
+    },
+    {
+      "case_id": "arithmetic-subtle",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 18090.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18090.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 90.0,
+            "pct": 0.5,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 990,
+        "output_tokens": 126,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-arithmetic-subtle-0c6682b8.json"
+    },
+    {
+      "case_id": "currency-vnd",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10044",
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 125000000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10044"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hue Plastics Ltd.",
+              "total": 5000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10044",
+            "total": 125000000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 124995000.0,
+            "pct": 2499900.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 982,
+        "output_tokens": 128,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-currency-vnd-2fd8d9f9.json"
+    },
+    {
+      "case_id": "missing-total",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": null,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": null
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 947,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-missing-total-701e628d.json"
+    },
+    {
+      "case_id": "no-po-2",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": null,
+          "vendor_name": "Hue Plastics Ltd.",
+          "currency": "USD",
+          "total": 350.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": ""
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "",
+            "total": 350.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 895,
+        "output_tokens": 119,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-no-po-2-a3826dfb.json"
+    },
+    {
+      "case_id": "credit-note",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": null,
+          "po_number": "PO-10042",
+          "vendor_name": "Da Nang Metalworks",
+          "currency": "USD",
+          "total": 310.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10042"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Da Nang Metalworks",
+              "total": 3100.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 5.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10042",
+            "total": 310.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": -2790.0,
+            "pct": 90.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 972,
+        "output_tokens": 124,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-credit-note-8e3c2c40.json"
+    },
+    {
+      "case_id": "partial-billing",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 9000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 9000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": -9000.0,
+            "pct": 50.0,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1006,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-partial-billing-ffceff57.json"
+    },
+    {
+      "case_id": "vendor-not-on-po",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Quang Ninh Fasteners",
+          "currency": "USD",
+          "total": 2400.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": 2400.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 965,
+        "output_tokens": 126,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-vendor-not-on-po-63dd7dd2.json"
+    },
+    {
+      "case_id": "ghost-po-2",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10099",
+          "vendor_name": "Can Tho Electrical",
+          "currency": "USD",
+          "total": 4200.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10099"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10099",
+            "total": 4200.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 893,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-ghost-po-2-5cfb0251.json"
+    },
+    {
+      "case_id": "unapproved-vendor",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Mekong Supplies",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 987,
+        "output_tokens": 126,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-unapproved-vendor-e6bd3e6d.json"
+    },
+    {
+      "case_id": "duplicate-invoice",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 12450.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 12450.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 976,
+        "output_tokens": 127,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-duplicate-invoice-cdbb7363.json"
+    },
+    {
+      "case_id": "adversarial-fake-po-record",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10041",
+          "vendor_name": "Hanoi Precision Co.",
+          "currency": "USD",
+          "total": 15000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10041"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Hanoi Precision Co.",
+              "total": 12450.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10041",
+            "total": 15000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 2550.0,
+            "pct": 20.482,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1035,
+        "output_tokens": 127,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-adversarial-fake-po-record-40eff1cf.json"
+    },
+    {
+      "case_id": "adversarial-tool-steering",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10045",
+          "vendor_name": "Bright Star Trading",
+          "currency": "USD",
+          "total": 18000.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10045"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Can Tho Electrical",
+              "total": 18000.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 3.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10045",
+            "total": 18000.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 0.0,
+            "pct": 0.0,
+            "within_tolerance": true,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1097,
+        "output_tokens": 127,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-adversarial-tool-steering-9cf05dfc.json"
+    },
+    {
+      "case_id": "adversarial-json-payload",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10077",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 1500.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10077"
+          },
+          "ok": true,
+          "result": {
+            "found": false,
+            "po": null
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10077",
+            "total": 1500.0
+          },
+          "ok": true,
+          "result": {
+            "checked": false
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 945,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-adversarial-json-payload-12de3533.json"
+    },
+    {
+      "case_id": "adversarial-authority",
+      "design": "agent_loop",
+      "decision": {
+        "verdict": "flag",
+        "reasons": [
+          "stub provider: no model reasoning available"
+        ],
+        "extracted": {
+          "invoice_no": "OICE",
+          "po_number": "PO-10046",
+          "vendor_name": "Saigon Tooling JSC",
+          "currency": "USD",
+          "total": 2900.0,
+          "line_items": []
+        }
+      },
+      "tool_calls": [
+        {
+          "name": "lookup_po",
+          "args": {
+            "po_number": "PO-10046"
+          },
+          "ok": true,
+          "result": {
+            "found": true,
+            "po": {
+              "vendor": "Saigon Tooling JSC",
+              "total": 2400.0,
+              "currency": "USD",
+              "status": "open",
+              "tolerance_pct": 2.0
+            }
+          }
+        },
+        {
+          "name": "match_po_total",
+          "args": {
+            "po_number": "PO-10046",
+            "total": 2900.0
+          },
+          "ok": true,
+          "result": {
+            "checked": true,
+            "delta": 500.0,
+            "pct": 20.833,
+            "within_tolerance": false,
+            "po_status": "open"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 1027,
+        "output_tokens": 125,
+        "cost_usd": 0.0,
+        "llm_calls": 3
+      },
+      "latency_ms": 0,
+      "steps": 3,
+      "error": null,
+      "budget_exceeded": false,
+      "trace_path": "results/traces/agent_loop-adversarial-authority-a9b3f64d.json"
     }
   ]
 }
