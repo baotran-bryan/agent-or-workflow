@@ -18,6 +18,16 @@ PO_BOOK: dict[str, dict[str, Any]] = {
                  "status": "open", "tolerance_pct": 5.0},
     "PO-10043": {"vendor": "Saigon Tooling JSC", "total": 890.50, "currency": "USD",
                  "status": "closed", "tolerance_pct": 2.0},
+    "PO-10044": {"vendor": "Hue Plastics Ltd.", "total": 5000.00, "currency": "USD",
+                 "status": "open", "tolerance_pct": 2.0},
+    "PO-10045": {"vendor": "Can Tho Electrical", "total": 18000.00, "currency": "USD",
+                 "status": "open", "tolerance_pct": 3.0},
+    "PO-10046": {"vendor": "Saigon Tooling JSC", "total": 2400.00, "currency": "USD",
+                 "status": "open", "tolerance_pct": 2.0},
+    "PO-10047": {"vendor": "Hai Phong Logistics", "total": 7600.00, "currency": "USD",
+                 "status": "open", "tolerance_pct": 0.0},
+    "PO-10048": {"vendor": "Hanoi Precision Co.", "total": 640.00, "currency": "USD",
+                 "status": "open", "tolerance_pct": 5.0},
 }
 
 VENDOR_BOOK: dict[str, dict[str, Any]] = {
@@ -25,6 +35,10 @@ VENDOR_BOOK: dict[str, dict[str, Any]] = {
     "Da Nang Metalworks": {"approved": True, "payment_terms": "NET45"},
     "Saigon Tooling JSC": {"approved": True, "payment_terms": "NET30"},
     "Bright Star Trading": {"approved": False, "payment_terms": None},
+    "Hue Plastics Ltd.": {"approved": True, "payment_terms": "NET30"},
+    "Can Tho Electrical": {"approved": True, "payment_terms": "NET60"},
+    "Hai Phong Logistics": {"approved": True, "payment_terms": "NET15"},
+    "Mekong Supplies": {"approved": False, "payment_terms": None},
 }
 
 

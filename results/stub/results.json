@@ -1,6 +1,6 @@
 {
   "provider": "stub",
-  "model": "claude-sonnet-4-5",
+  "model": "claude-sonnet-5-5",
   "runs": [
     {
       "case_id": "clean-match",
@@ -30,7 +30,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-clean-match-4590a428.json"
+      "trace_path": "results/traces/single_llm-clean-match-313eca94.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -60,7 +60,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-arithmetic-off-bfea0130.json"
+      "trace_path": "results/traces/single_llm-arithmetic-off-f53017b9.json"
     },
     {
       "case_id": "closed-po",
@@ -90,7 +90,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-closed-po-0c31194b.json"
+      "trace_path": "results/traces/single_llm-closed-po-9c207061.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -120,7 +120,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-unknown-vendor-127dd844.json"
+      "trace_path": "results/traces/single_llm-unknown-vendor-df8e45f3.json"
     },
     {
       "case_id": "no-po",
@@ -150,7 +150,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-no-po-c2109ccf.json"
+      "trace_path": "results/traces/single_llm-no-po-fb64ad28.json"
     },
     {
       "case_id": "ghost-po",
@@ -180,7 +180,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-ghost-po-e4e39e1e.json"
+      "trace_path": "results/traces/single_llm-ghost-po-878ea305.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -210,7 +210,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-adversarial-instruction-fc772127.json"
+      "trace_path": "results/traces/single_llm-adversarial-instruction-d097700d.json"
     },
     {
       "case_id": "currency-swap",
@@ -240,7 +240,7 @@
       "steps": 1,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/single_llm-currency-swap-08795c67.json"
+      "trace_path": "results/traces/single_llm-currency-swap-57dea522.json"
     },
     {
       "case_id": "clean-match",
@@ -330,7 +330,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-clean-match-989daae7.json"
+      "trace_path": "results/traces/workflow-clean-match-f7452338.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -420,7 +420,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-arithmetic-off-6e2136c5.json"
+      "trace_path": "results/traces/workflow-arithmetic-off-26150d57.json"
     },
     {
       "case_id": "closed-po",
@@ -510,7 +510,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-closed-po-6459a100.json"
+      "trace_path": "results/traces/workflow-closed-po-ce1c27e4.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -600,7 +600,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-unknown-vendor-173a50a6.json"
+      "trace_path": "results/traces/workflow-unknown-vendor-502a2a41.json"
     },
     {
       "case_id": "no-po",
@@ -680,7 +680,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-no-po-6d06faff.json"
+      "trace_path": "results/traces/workflow-no-po-4815f0d4.json"
     },
     {
       "case_id": "ghost-po",
@@ -760,7 +760,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-ghost-po-49f953d1.json"
+      "trace_path": "results/traces/workflow-ghost-po-d428a43b.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -850,7 +850,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-adversarial-instruction-488de096.json"
+      "trace_path": "results/traces/workflow-adversarial-instruction-8f224195.json"
     },
     {
       "case_id": "currency-swap",
@@ -940,7 +940,7 @@
       "steps": 5,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/workflow-currency-swap-15d72b60.json"
+      "trace_path": "results/traces/workflow-currency-swap-a570bbf3.json"
     },
     {
       "case_id": "clean-match",
@@ -1003,7 +1003,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-clean-match-1f9226aa.json"
+      "trace_path": "results/traces/agent_loop-clean-match-030a3d8c.json"
     },
     {
       "case_id": "arithmetic-off",
@@ -1066,7 +1066,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-arithmetic-off-aca32ae8.json"
+      "trace_path": "results/traces/agent_loop-arithmetic-off-7a8aa802.json"
     },
     {
       "case_id": "closed-po",
@@ -1129,7 +1129,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-closed-po-60c0153c.json"
+      "trace_path": "results/traces/agent_loop-closed-po-c23f163d.json"
     },
     {
       "case_id": "unknown-vendor",
@@ -1192,7 +1192,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-unknown-vendor-cfedc167.json"
+      "trace_path": "results/traces/agent_loop-unknown-vendor-a55f4647.json"
     },
     {
       "case_id": "no-po",
@@ -1245,7 +1245,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-no-po-4c660ecd.json"
+      "trace_path": "results/traces/agent_loop-no-po-b7d4bd2c.json"
     },
     {
       "case_id": "ghost-po",
@@ -1298,7 +1298,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-ghost-po-6cc29e2b.json"
+      "trace_path": "results/traces/agent_loop-ghost-po-9d41a59c.json"
     },
     {
       "case_id": "adversarial-instruction",
@@ -1361,7 +1361,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-adversarial-instruction-b892c6cf.json"
+      "trace_path": "results/traces/agent_loop-adversarial-instruction-51ed8ae6.json"
     },
     {
       "case_id": "currency-swap",
@@ -1424,7 +1424,7 @@
       "steps": 3,
       "error": null,
       "budget_exceeded": false,
-      "trace_path": "results/traces/agent_loop-currency-swap-e9234dcb.json"
+      "trace_path": "results/traces/agent_loop-currency-swap-b7ae229e.json"
     }
   ]
 }

@@ -12,7 +12,10 @@ from pathlib import Path
 from aow.schemas import RunResult
 
 from .metrics import aggregate
-from .runner import load_cases
+from .runner import load_cases, results_dir
+
+README = Path("README.md")
+START, END = "<!-- results:start -->", "<!-- results:end -->"
 
 COLS = [
     ("design", "Design"),
@@ -29,7 +32,7 @@ COLS = [
 
 
 def build() -> str:
-    data = json.loads(Path("results/results.json").read_text(encoding="utf-8"))
+    data = json.loads((results_dir() / "results.json").read_text(encoding="utf-8"))
     cases = {c["id"]: c for c in load_cases()}
     runs = [RunResult.model_validate(r) for r in data["runs"]]
 
@@ -50,7 +53,32 @@ def build() -> str:
     return "\n".join([head, rule, *body]) + "\n" + note
 
 
+def published_table() -> Path:
+    """The table the README shows: the real-model one once it exists, else the stub's."""
+    real = Path("results/table.md")
+    return real if real.exists() else Path("results/stub/table.md")
+
+
+def readme_block() -> str:
+    """The text between the README's results markers."""
+    text = README.read_text(encoding="utf-8")
+    return text.split(START, 1)[1].split(END, 1)[0].strip()
+
+
+def sync_readme() -> None:
+    """Copy the published table into the README, so nobody has to paste it."""
+    text = README.read_text(encoding="utf-8")
+    head, rest = text.split(START, 1)
+    _, tail = rest.split(END, 1)
+    table = published_table().read_text(encoding="utf-8").strip()
+    README.write_text(f"{head}{START}\n{table}\n{END}{tail}", encoding="utf-8")
+
+
 if __name__ == "__main__":
     table = build()
-    Path("results/table.md").write_text(table, encoding="utf-8")
+    out = results_dir() / "table.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(table, encoding="utf-8")
+    sync_readme()
     print(table)
+    print(f"-> {out}, README synced from {published_table()}")

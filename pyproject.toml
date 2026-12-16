@@ -10,7 +10,9 @@ dependencies = [
 
 [project.optional-dependencies]
 # Real providers are optional so CI runs with the deterministic stub.
-anthropic = ["anthropic>=0.40"]
+# >=2.0: sends API version 2026-10-21, which is what llm.py is written for
+# (no sampling parameters, output_config.effort).
+anthropic = ["anthropic>=2.0"]
 dev = ["pytest>=8.2", "pytest-asyncio>=0.23", "ruff>=0.5"]
 
 [build-system]
