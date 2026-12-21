@@ -33,9 +33,10 @@ difference in the table below is a difference in control flow, not tooling.
 _anthropic / claude-sonnet-5-5, 32 cases. Regenerate with `make eval && make report`._
 <!-- results:end -->
 
-**The numbers above are from the deterministic stub provider**, which has no
-model reasoning in it at all. They prove the harness runs; they say nothing
-about design quality. Replace this table with a real run before publishing:
+The numbers above are one real run against `claude-sonnet-5-5` at effort
+`medium`, under `AOW_MAX_COST_USD=0.05` and `AOW_MAX_STEPS=8`. CI does not
+call the model: it runs the deterministic stub (`results/stub/`), which
+proves the harness runs and says nothing about design quality. To reproduce:
 
 ```bash
 cp .env.example .env         # set AOW_PROVIDER=anthropic and your key
@@ -70,9 +71,15 @@ honest reading.
   for a 1-point difference in accuracy to mean anything. Read gaps under
   ~10 points as noise.
 - **`duplicate-invoice` fails on every design.** It resubmits INV-7781 from
-  `clean-match`. No tool records which invoices were already paid, so every
-  design approves a double payment. This is the argument for adding
+  `clean-match`. No tool records which invoices were already paid, so no
+  design can reject it: in the real run the workflow approves the double
+  payment and the other two only flag it. This is the argument for adding
   `seen_invoices()`. The case stays red until that tool exists.
+- **Line items with no `qty` or `unit_price` break extraction.** In the real
+  run the model left those fields empty on `no-po`, `no-po-2` and
+  `arithmetic-off`, the schema requires numbers, and the run errored instead
+  of returning a Decision (5 of 96 runs, 3 of them the workflow's). These
+  count as errors in the table, not as wrong verdicts.
 - **No tool checks currency.** `currency-swap` bills 3100 EUR against a
   3100 USD PO and passes every tool check, so the workflow's rule approves it.
   Only a design that reads the currency itself can flag it.
